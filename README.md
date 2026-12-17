@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Dhruv! 👋
+BCA Student | Aspiring Software Developer
 
-<!--
-**dhruvdevtech/dhruvdevtech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer interested in building web applications and solving programming problems.
 
-Here are some ideas to get you started:
+Currently learning
+- JavaScript and advanced JavaScript concepts
+- React.js and Node.js
+- Data Structures and Algorithms
+Technologies
+Java
+JavaScript
+React.js
+Node.js
+Express.js
+MongoDB
+HTML
+CSS
+Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Connect with me
+Github : https://github.com/dhruvdevtech/
+Linkedin : https://www.linkedin.com/in/dhruv-dabhi-developer/
